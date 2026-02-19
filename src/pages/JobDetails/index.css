@@ -1,0 +1,128 @@
+.page-bg {
+  background: #000;
+  min-height: 100vh;
+  padding: 30px;
+  color: #fff;
+}
+
+.job-card {
+  background: #202020;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.job-header {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logo {
+  width: 55px;
+}
+
+.title {
+  margin-bottom: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon {
+  margin-right: 6px;
+}
+
+.star {
+  color: #fbbf24;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.salary {
+  font-weight: bold;
+}
+
+.desc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.visit {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.desc-text {
+  margin: 12px 0 20px;
+  color: #cbd5e1;
+}
+
+.skills {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.skill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.life {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.life-img {
+  width: 300px;
+  border-radius: 8px;
+}
+
+.similar-title {
+  margin: 20px 0;
+}
+
+.similar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.similar-card {
+  background: #202020;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.similar-desc {
+  color: #cbd5e1;
+  margin: 8px 0;
+}
+
+.similar-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.failure-view {
+  text-align: center;
+}
